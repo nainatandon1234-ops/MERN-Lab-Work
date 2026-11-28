@@ -174,7 +174,7 @@ Follow these steps to execute the assignments:
 
 ## 👨‍💻 Author
 
-- **Name:** Niharika Tondon
+- **Name:** Niharika Tandon
 - **Student ID:** BCS2024313
 - **Section:** D
 - **Course:** B.Tech Computer Science and Engineering
